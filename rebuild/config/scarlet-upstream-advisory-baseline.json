@@ -3,8 +3,8 @@
   "sideStoreAdvisory": {
     "repository": "SideStore/SideStore",
     "branch": "develop",
-    "head": "cd260851ae99bf1fc946b123db24e89c8cd21dc6"
+    "head": "613382511840fe3a8bcbb604eeb16edee492ce8e"
   },
-  "observedAt": "2026-11-06",
+  "observedAt": "2026-12-12T09:31:37.930423+00:00",
   "notes": "Main parent LiveContainer/LiveContainer and embedded LiveContainer/SideStore pins remain authoritative. This advisory is never silently substituted for the embedded fork."
 }
